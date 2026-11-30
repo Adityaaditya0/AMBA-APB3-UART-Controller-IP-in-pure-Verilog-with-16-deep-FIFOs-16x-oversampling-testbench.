@@ -1,0 +1,68 @@
+# ==============================================================================
+# Verilog / SystemVerilog Simulation — .gitignore
+# ==============================================================================
+
+# Icarus Verilog
+*.vvp
+*.vcd
+a.out
+
+# Synopsys VCS
+simv
+simv.daidir/
+csrc/
+ucli.key
+inter.vpd
+DVEfiles/
+
+# Cadence Xcelium / Incisive
+xcelium.d/
+INCA_libs/
+*.shm/
+*.dsn
+*.trn
+
+# Mentor/Siemens QuestaSim / ModelSim
+work/
+transcript
+vsim.wlf
+*.wlf
+modelsim.ini
+
+# Verilator
+obj_dir/
+
+# Xilinx Vivado
+*.jou
+*.log
+*.str
+.Xil/
+*.xpr
+*.bit
+*.ltx
+
+# General build artifacts
+*.o
+*.d
+*.bak
+*.orig
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archives
+*.zip
+*.tar.gz
+
+# EDA Playground artifacts
+result.zip
+ACCELLERA_OVL_VHDL_LIB/
